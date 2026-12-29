@@ -693,93 +693,6 @@
   <programme start="20261229235500 +0800" stop="20261229235900 +0800" channel="如东1新闻综合">
     <title lang="zh">关机广告</title>
   </programme>
-  <programme start="20261228053000 +0800" stop="20261228053500 +0800" channel="如东FM89.6">
-    <title lang="zh">报时+开始曲</title>
-  </programme>
-  <programme start="20261228053500 +0800" stop="20261228060000 +0800" channel="如东FM89.6">
-    <title lang="zh">《金色年华》</title>
-  </programme>
-  <programme start="20261228060000 +0800" stop="20261228062500 +0800" channel="如东FM89.6">
-    <title lang="zh">《365健康派》</title>
-  </programme>
-  <programme start="20261228062500 +0800" stop="20261228063000 +0800" channel="如东FM89.6">
-    <title lang="zh">《天气早知道》</title>
-  </programme>
-  <programme start="20261228063000 +0800" stop="20261228070000 +0800" channel="如东FM89.6">
-    <title lang="zh">转播《新闻和报纸摘要》</title>
-  </programme>
-  <programme start="20261228070000 +0800" stop="20261228073500 +0800" channel="如东FM89.6">
-    <title lang="zh">转播《江苏新闻联播》</title>
-  </programme>
-  <programme start="20261228073500 +0800" stop="20261228075000 +0800" channel="如东FM89.6">
-    <title lang="zh">《如东新闻》</title>
-  </programme>
-  <programme start="20261228075000 +0800" stop="20261228080000 +0800" channel="如东FM89.6">
-    <title lang="zh">《理财微剧》</title>
-  </programme>
-  <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="如东FM89.6">
-    <title lang="zh">《Hi，早高峰》(直播)</title>
-  </programme>
-  <programme start="20261228090000 +0800" stop="20261228100000 +0800" channel="如东FM89.6">
-    <title lang="zh">《文静的音乐时间》(直播)</title>
-  </programme>
-  <programme start="20261228100000 +0800" stop="20261228110000 +0800" channel="如东FM89.6">
-    <title lang="zh">《汽车原动力》(直播)</title>
-  </programme>
-  <programme start="20261228110000 +0800" stop="20261228112000 +0800" channel="如东FM89.6">
-    <title lang="zh">《大沈阳说如东》</title>
-  </programme>
-  <programme start="20261228112000 +0800" stop="20261228120000 +0800" channel="如东FM89.6">
-    <title lang="zh">《午间特别节目》</title>
-  </programme>
-  <programme start="20261228120000 +0800" stop="20261228122000 +0800" channel="如东FM89.6">
-    <title lang="zh">《如东新闻》</title>
-  </programme>
-  <programme start="20261228122000 +0800" stop="20261228130000 +0800" channel="如东FM89.6">
-    <title lang="zh">《只听好歌不说话》</title>
-  </programme>
-  <programme start="20261228130000 +0800" stop="20261228140000 +0800" channel="如东FM89.6">
-    <title lang="zh">《FM 剧场》（两集之间《理财微剧》）</title>
-  </programme>
-  <programme start="20261228140000 +0800" stop="20261228150000 +0800" channel="如东FM89.6">
-    <title lang="zh">《汽车原动力》（重播）</title>
-  </programme>
-  <programme start="20261228150000 +0800" stop="20261228160000 +0800" channel="如东FM89.6">
-    <title lang="zh">《一路有的聊》</title>
-  </programme>
-  <programme start="20261228160000 +0800" stop="20261228170000 +0800" channel="如东FM89.6">
-    <title lang="zh">《宇你悦读》(直播)</title>
-  </programme>
-  <programme start="20261228170000 +0800" stop="20261228180000 +0800" channel="如东FM89.6">
-    <title lang="zh">《Hi，晚高峰》(直播)</title>
-  </programme>
-  <programme start="20261228180000 +0800" stop="20261228182000 +0800" channel="如东FM89.6">
-    <title lang="zh">《如东新闻》</title>
-  </programme>
-  <programme start="20261228182000 +0800" stop="20261228183000 +0800" channel="如东FM89.6">
-    <title lang="zh">行业之声</title>
-  </programme>
-  <programme start="20261228183000 +0800" stop="20261228190000 +0800" channel="如东FM89.6">
-    <title lang="zh">转播《新闻和报纸摘要》</title>
-  </programme>
-  <programme start="20261228190000 +0800" stop="20261228192000 +0800" channel="如东FM89.6">
-    <title lang="zh">《大沈阳说如东》</title>
-  </programme>
-  <programme start="20261228192000 +0800" stop="20261228200000 +0800" channel="如东FM89.6">
-    <title lang="zh">重播《午间特别节目》</title>
-  </programme>
-  <programme start="20261228200000 +0800" stop="20261228210000 +0800" channel="如东FM89.6">
-    <title lang="zh">《电台情歌》</title>
-  </programme>
-  <programme start="20261228210200 +0800" stop="20261228220200 +0800" channel="如东FM89.6">
-    <title lang="zh">《城市树洞》</title>
-  </programme>
-  <programme start="20261228220200 +0800" stop="20261228223000 +0800" channel="如东FM89.6">
-    <title lang="zh">《悦读时间》</title>
-  </programme>
-  <programme start="20261228223000 +0800" stop="20261228233000 +0800" channel="如东FM89.6">
-    <title lang="zh">夜曲</title>
-  </programme>
   <programme start="20261229053000 +0800" stop="20261229053500 +0800" channel="如东FM89.6">
     <title lang="zh">报时+开始曲</title>
   </programme>
@@ -865,6 +778,93 @@
     <title lang="zh">《悦读时间》</title>
   </programme>
   <programme start="20261229223000 +0800" stop="20261229233000 +0800" channel="如东FM89.6">
+    <title lang="zh">夜曲</title>
+  </programme>
+  <programme start="20261230053000 +0800" stop="20261230053500 +0800" channel="如东FM89.6">
+    <title lang="zh">报时+开始曲</title>
+  </programme>
+  <programme start="20261230053500 +0800" stop="20261230060000 +0800" channel="如东FM89.6">
+    <title lang="zh">《金色年华》</title>
+  </programme>
+  <programme start="20261230060000 +0800" stop="20261230062500 +0800" channel="如东FM89.6">
+    <title lang="zh">《365健康派》</title>
+  </programme>
+  <programme start="20261230062500 +0800" stop="20261230063000 +0800" channel="如东FM89.6">
+    <title lang="zh">《天气早知道》</title>
+  </programme>
+  <programme start="20261230063000 +0800" stop="20261230070000 +0800" channel="如东FM89.6">
+    <title lang="zh">转播《新闻和报纸摘要》</title>
+  </programme>
+  <programme start="20261230070000 +0800" stop="20261230073500 +0800" channel="如东FM89.6">
+    <title lang="zh">转播《江苏新闻联播》</title>
+  </programme>
+  <programme start="20261230073500 +0800" stop="20261230075000 +0800" channel="如东FM89.6">
+    <title lang="zh">《如东新闻》</title>
+  </programme>
+  <programme start="20261230075000 +0800" stop="20261230080000 +0800" channel="如东FM89.6">
+    <title lang="zh">《理财微剧》</title>
+  </programme>
+  <programme start="20261230080000 +0800" stop="20261230090000 +0800" channel="如东FM89.6">
+    <title lang="zh">《Hi，早高峰》(直播)</title>
+  </programme>
+  <programme start="20261230090000 +0800" stop="20261230100000 +0800" channel="如东FM89.6">
+    <title lang="zh">《文静的音乐时间》(直播)</title>
+  </programme>
+  <programme start="20261230100000 +0800" stop="20261230110000 +0800" channel="如东FM89.6">
+    <title lang="zh">《汽车原动力》(直播)</title>
+  </programme>
+  <programme start="20261230110000 +0800" stop="20261230112000 +0800" channel="如东FM89.6">
+    <title lang="zh">《大沈阳说如东》</title>
+  </programme>
+  <programme start="20261230112000 +0800" stop="20261230120000 +0800" channel="如东FM89.6">
+    <title lang="zh">《午间特别节目》</title>
+  </programme>
+  <programme start="20261230120000 +0800" stop="20261230122000 +0800" channel="如东FM89.6">
+    <title lang="zh">《如东新闻》</title>
+  </programme>
+  <programme start="20261230122000 +0800" stop="20261230130000 +0800" channel="如东FM89.6">
+    <title lang="zh">《只听好歌不说话》</title>
+  </programme>
+  <programme start="20261230130000 +0800" stop="20261230140000 +0800" channel="如东FM89.6">
+    <title lang="zh">《FM 剧场》（两集之间《理财微剧》）</title>
+  </programme>
+  <programme start="20261230140000 +0800" stop="20261230150000 +0800" channel="如东FM89.6">
+    <title lang="zh">《汽车原动力》（重播）</title>
+  </programme>
+  <programme start="20261230150000 +0800" stop="20261230160000 +0800" channel="如东FM89.6">
+    <title lang="zh">《一路有的聊》</title>
+  </programme>
+  <programme start="20261230160000 +0800" stop="20261230170000 +0800" channel="如东FM89.6">
+    <title lang="zh">《宇你悦读》(直播)</title>
+  </programme>
+  <programme start="20261230170000 +0800" stop="20261230180000 +0800" channel="如东FM89.6">
+    <title lang="zh">《Hi，晚高峰》(直播)</title>
+  </programme>
+  <programme start="20261230180000 +0800" stop="20261230182000 +0800" channel="如东FM89.6">
+    <title lang="zh">《如东新闻》</title>
+  </programme>
+  <programme start="20261230182000 +0800" stop="20261230183000 +0800" channel="如东FM89.6">
+    <title lang="zh">行业之声</title>
+  </programme>
+  <programme start="20261230183000 +0800" stop="20261230190000 +0800" channel="如东FM89.6">
+    <title lang="zh">转播《新闻和报纸摘要》</title>
+  </programme>
+  <programme start="20261230190000 +0800" stop="20261230192000 +0800" channel="如东FM89.6">
+    <title lang="zh">《大沈阳说如东》</title>
+  </programme>
+  <programme start="20261230192000 +0800" stop="20261230200000 +0800" channel="如东FM89.6">
+    <title lang="zh">重播《午间特别节目》</title>
+  </programme>
+  <programme start="20261230200000 +0800" stop="20261230210000 +0800" channel="如东FM89.6">
+    <title lang="zh">《电台情歌》</title>
+  </programme>
+  <programme start="20261230210200 +0800" stop="20261230220200 +0800" channel="如东FM89.6">
+    <title lang="zh">《城市树洞》</title>
+  </programme>
+  <programme start="20261230220200 +0800" stop="20261230223000 +0800" channel="如东FM89.6">
+    <title lang="zh">《悦读时间》</title>
+  </programme>
+  <programme start="20261230223000 +0800" stop="20261230233000 +0800" channel="如东FM89.6">
     <title lang="zh">夜曲</title>
   </programme>
   <programme start="20261229000000 +0800" stop="20261229070000 +0800" channel="苏州1新闻综合">
